@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="SamiENatyFlix — descubra filmes e séries para sua próxima maratona.">
+<title>SamiENatyFlix — Filmes e séries</title><link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css"><script defer src="js/script.js"></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#inicio"><span class="brand-mark">SN</span><span class="brand-name">SamiENatyFlix</span></a>
+<nav><a class="active" href="#inicio">Início</a><a href="#bombando">Em alta</a><a href="#catalogo">Filmes e séries</a><a href="#lista">Minha lista</a></nav>
+<div class="right"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Buscar títulos..." aria-label="Buscar títulos"><kbd>⌘ K</kbd></label>
+<button class="profile" id="profileBtn" aria-label="Abrir perfil"><img src="img/avatar.png" alt="Perfil"><span>⌄</span></button></div></header>
+<main id="inicio">
+<section class="hero art-verity"><div class="hero-glow"></div><div class="hero-content">
+<p class="eyebrow"><span class="live-dot"></span> SAMIENATYFLIX <span>•</span> DESTAQUE DA SEMANA</p>
+<p class="hero-pretitle">UM SEGREDO. DUAS VERSÕES. NENHUMA VERDADE.</p><h1>VERITY</h1>
+<div class="meta"><b class="match">★ Em destaque</b><span>2026</span><span class="tag">Suspense psicológico</span><span class="tag">Filme</span></div>
+<p class="synopsis">Com Anne Hathaway e Dakota Johnson, um manuscrito secreto transforma uma investigação em um jogo perigoso de dúvidas e revelações.</p>
+<div class="actions"><a class="btn btn-primary" href="detalhe-verity.html">＋ Ver detalhes</a><a class="btn btn-glass" href="#catalogo">⌄ Explorar catálogo</a></div>
+</div><div class="hero-side-note"><span>01 / 05</span><i></i><span>CATÁLOGO 2026</span></div><div class="hero-bottom"><span>SAMIENATYFLIX SELECTION</span><strong>Histórias que ficam com você.</strong></div></section>
+<section class="catalog" id="bombando"><div class="section-title"><div><p class="section-overline">ESCOLHAS DA SAMIENATYFLIX</p><h2>Em alta agora</h2></div><span class="section-hint">O que merece entrar na sua lista</span></div><div class="cards" id="trending"></div></section>
+<section class="catalog" id="catalogo"><div class="section-title"><div><p class="section-overline">FILMES E SÉRIES</p><h2>Para sua próxima sessão</h2></div><span class="section-hint">5 títulos selecionados</span></div><div class="cards" id="allCatalog"></div></section>
+<section class="catalog" id="lista"><div class="section-title"><div><p class="section-overline">SALVOS POR VOCÊ</p><h2>Minha lista</h2></div><span class="section-hint">Seus próximos favoritos</span></div><div class="cards" id="myList"><p class="empty">Sua lista está vazia. Use o botão + em um título para salvá-lo aqui.</p></div></section>
+</main>
+<footer><a class="brand" href="#inicio"><span class="brand-mark">SN</span><span class="brand-name">SamiENatyFlix</span></a><p>Seu próximo universo começa aqui.</p><small>© 2026 SamiENatyFlix • Projeto demonstrativo de catálogo</small></footer>
+<div class="profile-pop" id="profilePop"><img src="img/avatar.png" alt=""><b>Seu perfil</b><a href="#lista">Minha lista</a><a href="#inicio">Voltar ao início</a></div>
+</body></html>
